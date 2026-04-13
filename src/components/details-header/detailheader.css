@@ -1,0 +1,18 @@
+/* Header detail*/
+.div__header_styling {
+    display: flex;
+    align-items: center;
+    padding: 8px;
+}
+
+.div__header_styling h2 {
+    margin-left: 15px;
+    text-transform: capitalize;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.div__header_styling p {
+    margin-left: auto;
+    font-size: 12px;
+}

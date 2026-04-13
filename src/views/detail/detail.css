@@ -1,0 +1,197 @@
+/* --------detail view------all containers-------------------------- */
+
+/* wrapper arround body i.e div */
+
+.wrapper-detail {
+    padding: 6px;
+    margin-inline: auto;
+    height: 100vh;
+}
+
+.wrapper-detail {
+    background-image: url("../pokeball.svg");
+    background-repeat: no-repeat;
+    background-size: 350px 250px;
+    background-position: 280% 1%;
+    background-attachment: fixed;
+
+
+}
+
+
+/* --------this is main i.e class name given to  main -------------------------------- */
+
+.main__pokemon-detail {
+    position: relative;
+}
+
+
+/* --------article i.e about -------------------------------- */
+
+.about_article {
+
+    background-color: white;
+    margin-inline: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-radius: 0.5rem;
+
+}
+
+.section_about h2 {
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 4px;
+    margin-bottom: 8px;
+}
+
+.section__inside_about {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+
+}
+
+/* pil div */
+.pil {
+    height: 30px;
+    width: 100px;
+    border-radius: 2rem;
+    text-align: center;
+    align-content: center;
+    font-size: 10px;
+    color: white;
+    font-weight: bold;
+}
+
+.pil_wrapper {
+    display: flex;
+    gap: 1rem;
+}
+
+
+
+/* section 1 inside article with about heading */
+
+
+.card_inside {
+    padding-inline: 1.5rem;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 3px;
+
+
+}
+
+.card_inside img {
+    height: 16px;
+    width: 16px;
+}
+
+.card_inside h3 {
+    padding: 0.25rem;
+    font-size: 8px;
+    font-weight: 400;
+    color: #666666;
+}
+
+.card_inside figure {
+
+    align-items: center;
+    gap: 0.2rem;
+}
+
+.card_inside figcaption p {
+
+    font-size: 10px;
+}
+
+.card_inside:nth-child(2) {
+    border-left: 1px solid lightgrey;
+    border-right: 1px solid lightgrey;
+}
+
+.card_inside:nth-child(2) figure img {
+    transform: rotate(90deg);
+}
+
+
+.about_text {
+    padding: 0.5rem 1.5rem;
+    font-size: 10px;
+}
+
+/* ul__abilities */
+
+.ul__abilities {
+    list-style: none;
+    text-transform: capitalize;
+    text-align: justify;
+    font-size: 10px;
+}
+
+
+/* table ---section with base stats */
+.section__stats {
+
+    padding: 0 0.5rem;
+    margin-top: 15px;
+    margin-bottom: 20px;
+
+}
+
+.section__stats h2 {
+
+    font-size: 14px;
+
+}
+
+.table__stats {
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 1px;
+
+
+}
+
+.progress_wrapper {
+    height: 4px;
+    width: 230px;
+    border-radius: 2px;
+    overflow: hidden;
+
+
+}
+
+.progress_bar {
+    height: 4px;
+    border-radius: 2px;
+
+}
+
+
+
+.table__stats td {
+    width: 100%;
+
+
+}
+
+.table__stats td:first-child {
+    width: 30%;
+}
+
+.table__stats th {
+    border-right: 1px solid #E0E0E0;
+    border-collapse: collapse;
+    padding: 0 3px;
+    text-align: center;
+    font-size: 10px;
+}
+
+.table__stats tr td p {
+    padding: 0 7px;
+    text-align: right;
+    font-size: 10px;
+}

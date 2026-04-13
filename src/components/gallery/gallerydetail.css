@@ -1,0 +1,33 @@
+.gallery {
+    text-align: center;
+    aspect-ratio: 2/ 1;
+}
+
+
+
+.gallery__content {
+
+    position: absolute;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    top: 40px;
+}
+
+.gallery__content img {
+
+    margin: 0 auto;
+    aspect-ratio: 1/1;
+    width: 55.5%;
+}
+
+
+
+.about_article {
+    padding-top: 52px;
+}
+
+.btn {
+    height: 10px;
+    width: 10px;
+}
